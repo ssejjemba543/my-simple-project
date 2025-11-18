@@ -1,0 +1,180 @@
+h1{
+    color:aqua;
+}
+title{
+    font-family: sans-serif,'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.Main{
+    width:100;
+    background:linear-gradient(to top,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(pog\ \(1\).jpg);
+    background-position:center;
+    background-size:cover;
+    height:109vh;
+}
+.menu{
+    width:400px;
+    float:left;
+    height:70px
+}
+.red{
+    color:aqua;
+    margin-left:20px;
+    font-family:Tahoma;
+    font-size:19px;
+}
+.ul{
+    float:left;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+ul li{
+     list-style:none;
+    margin-left:62px;
+    margin-top:27px;
+    font-size:14px;
+}
+ul li a{
+    text-decoration: none;
+    color:#fff;
+    font-family:Arial;
+    font-weight: bold;
+    transition:0.4s ease-in-out;
+}
+ul li a:hover{
+    color:#ff7200;
+
+}
+.note{
+    color:#ff7200;
+}
+.kh{
+    font-weight:500;
+    font-family:Tahoma;
+    font-size:25px;
+    margin-left:870px;
+}
+
+.hero h1{
+    font-size:40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ .hero p{
+    margin:auto;
+    Letter-spacing:1px;
+ } 
+ .hero h1{
+    margin-top:3px;
+    margin-bottom:0px;
+    letter-spacing:1px;
+    margin-left:400px;
+    align-items:center; 
+    font-size:35px;
+    font-family:sans-serif;
+ }
+
+ .hero p{
+    font-size:25px;
+    margin-left:290px;
+    letter-spacing:1px;
+    font-family: Tahoma;
+
+ }
+ .addresss {
+    font-weight:bolder;
+    font-size:35px;
+    font-family: Tahoma;
+    text-decoration:wavy solid #ff7200;
+ }
+ .content-section {
+    font-size:17px;
+    font-family:Tahoma;
+ }
+ .form{
+    width:250px;
+    height:280px;
+    background:linear-gradient(to top,rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    position:absolute;
+    top:30px;
+    left:870px;
+}
+.form{
+    width:220px;
+    font-family:sans-serif;
+    text-align:center;
+    color:#ff7200;
+    font-size:22px;
+    background-color:white;
+    border-radius:10px;
+    margin:2px;
+    padding:8px;
+
+}
+.icons{
+    left:370px;
+}
+.game-card{
+    background-position:cover;
+}
+
+
+
+
+.form-group{
+    width:200px;
+    border-radius:10px;
+    font-family:Tahoma;
+    font-weight:400px;
+    color:#000;
+    background:#fff;
+}
+.cn{
+    background-color:aquamarine;
+    font-weight:500px;
+    font-size:20px;
+    margin-bottom:0px;
+    margin-top:150px;
+    margin-left:50px;
+    border:none;
+    border-radius:10px;
+    width:100px;
+    height:50px;
+}
+ 
+.cn a:hover{
+    color:#ff7200;
+    transition:0.4s ease;
+}
+ 
+.icons{
+    left:380px;
+}
+
+.acc{
+    font-size :17px;
+    font-family:Tahoma;
+    font-style: italic;
+}
+.pi{
+    border-radius:none;
+    background-color:#fff;
+
+}
+.pt{
+    border-radius:none;
+    
+}
+.less a:hover{
+    color:orange;
+    transition:0.3s ease;
+}
+.content-section{
+    font-family:Tahoma;
+    color:#000;
+    letter-spacing:1px;
+    text-decoration:none;
+
+}
+.gam{
+    border-radius:10px; 
+}
